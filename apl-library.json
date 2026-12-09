@@ -1,20 +1,20 @@
 {
-  "name": "wsgiproxy2",
-  "package": "WSGIProxy2",
-  "version": "1.0.0",
-  "title": "مكتبة wsgiproxy2 — مكتبة wsgiproxy للغة APL للغة APL",
-  "description": "مكتبة wsgiproxy للغة APL. كلمات عربية للغة APL تلف حزمة wsgiproxy.",
-  "entry": "wsgiproxy2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "WSGIProxy2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wsgiproxy2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wsgiproxy2"
+ "name": "wsgiproxy2",
+ "package": "WSGIProxy2",
+ "version": "1.0.0",
+ "title": "مكتبة wsgiproxy2 للغة APL",
+ "description": "مكتبة wsgiproxy للغة APL. كلمات عربية للغة APL تلف حزمة wsgiproxy.",
+ "entry": "wsgiproxy2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "WSGIProxy2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wsgiproxy2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wsgiproxy2"
 }
