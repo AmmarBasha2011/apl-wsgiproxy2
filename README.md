@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة wsgiproxy2 للغة APL
 
 مكتبة wsgiproxy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wsgiproxy`.
